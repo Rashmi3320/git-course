@@ -1,3 +1,2 @@
-hello file3
-hello file3
-hello file3
+a = "hello file3"
+print(a)
